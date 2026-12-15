@@ -48,21 +48,65 @@ footer{border-top:1px solid var(--rule)}.foot{padding:28px 0;gap:20px;font-size:
 @media print{header,footer,.switcher,.cta{display:none}.hero{border:none}.splash,.section{padding:14px 0}h1{font-size:36pt}.case[hidden],.case{display:block;break-before:page}.notepad{margin-bottom:22px}.columns{display:block}.columns h2{margin-bottom:24px}details>*{display:block}.drawing{width:100%}}
 
 [hidden]{display:none!important}
+/* Show Your Work | Error-based learning */
+nav{gap:clamp(14px,1.85vw,30px)}
+nav a{white-space:nowrap}
+#learning{background:#f6f9ff;border-bottom:1px solid var(--rule)}
+#learning .case{grid-template-columns:1.1fr .9fr;gap:6%;align-items:start}
+#learning h2{max-width:920px}
+#learning .learning-intro{max-width:820px;margin:0 0 35px;font-size:1.16rem}
+#learning .reading h3{line-height:1.2}
+#learning .reading h3:not(:first-child){margin-top:30px}
+#learning figure{background:white;border:1px solid var(--rule);border-radius:14px;padding:clamp(20px,2.35vw,34px);margin:0}
+#learning figcaption{font:1.65rem/1.18 var(--serif);letter-spacing:-.03em;margin:8px 0 16px}
+#learning figure p{font-size:1rem;line-height:1.5}
+#learning .bars{margin:22px 0;display:grid;gap:18px}
+#learning .bar-label{display:flex;align-items:baseline;gap:10px;justify-content:space-between;font-size:1rem;font-weight:bold}
+#learning .bar-label span{font-variant-numeric:tabular-nums;color:var(--blue)}
+#learning .track{background:#e9eff9;border-radius:4px;overflow:hidden;margin-top:5px;height:13px}
+#learning .track i{display:block;height:100%;background:var(--blue)}
+#learning .note{border-top:1px solid var(--rule);padding-top:16px;margin-top:18px;font-size:.94rem}
+#learning .demo{margin-top:32px;padding-top:20px}
+#learning .demo p{max-width:850px}
+#reflection{scroll-margin-bottom:0}
+@media (max-width:1120px){
+ .bar{width:94%;gap:15px}.brand{font-size:1.17rem}.brand svg{width:32px}nav{gap:16px;font-size:.93rem}
+}
+@media (max-width:970px){
+ :root{scroll-padding-top:110px}.bar{flex-direction:column;gap:4px;padding:10px 0 0}.brand svg{height:33px}
+ nav{width:min(100%,755px);gap:8px}.brand{font-size:1.23rem}
+}
+@media (max-width:760px){
+ #learning .case{grid-template-columns:1fr;gap:26px}
+ #learning .learning-intro{font-size:1.07rem;margin-bottom:26px}
+}
+@media (max-width:695px){
+ :root{scroll-padding-top:135px}
+ nav{display:grid;grid-template-columns:max-content max-content max-content;justify-content:space-evenly;column-gap:8px;row-gap:0;font-size:.9rem}
+ nav a{text-align:center;line-height:2.65}
+}
+@media (max-width:405px){
+ nav{font-size:.86rem;column-gap:4px;grid-template-columns:1fr 1.15fr .8fr}
+ nav a{white-space:normal;line-height:1.18;padding:7px 0}
+ :root{scroll-padding-top:155px}
+}
+@media print{#learning .case{break-before:auto}#learning figure{break-inside:avoid}}
 </style>
+
 
 </head>
 <body>
 <header><div class="frame bar">
 <a class="brand" href="#overview" aria-label="Show Your Work home"><svg aria-hidden="true" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12q8-1 18 5v22Q13 33 3 34zM41 12q-9-1-20 5v22q10-6 20-5z" fill="#e4edff"/><path d="M9 19l6 2m-6 4 6 2m13-6 6-2m-6 8 6-2M21 3v6M11 5l3 4m17-4-3 4"/></svg>Show Your Work</a>
-<nav aria-label="Main"><a href="#overview" aria-current="location">Overview</a><a href="#examples">Examples</a><a href="#teaching">In the classroom</a><a href="#sources">Sources</a></nav>
+<nav aria-label="Main"><a href="#overview" aria-current="location">Overview</a><a href="#learning">Error-based learning</a><a href="#examples">Examples</a><a href="#teaching">In the classroom</a><a href="#reflection">My reflection</a><a href="#sources">Sources</a></nav>
 </div></header>
 <div id="homepage"><main>
 <section class="hero" id="overview"><div class="frame splash">
 <div>
 <div class="kicker">Algebra 1 &nbsp;/&nbsp; Anthony Bowen</div>
 <h1>What a<br><em>wrong answer<svg viewBox="0 0 500 23" aria-hidden="true"><path d="M4 15Q195 -3 495 12L484 21Q241 8 6 22Z" fill="#ffdf78"/></svg></em><br>can teach us</h1>
-<p class="lead">Did a student rush through a step, or did they misunderstand the math? A good follow-up question can help a teacher tell the difference.</p>
-<a class="cta" href="#examples">Explore the examples</a>
+<p class="lead">How can Algebra 1 teachers use mistakes to help students understand the math and feel comfortable trying again?</p>
+<a class="cta" href="#learning">Explore error-based learning</a>
 </div>
 <svg class="drawing" viewBox="0 0 600 502" role="img" aria-label="On notebook paper, a student expands 3 times the quantity x plus 4 as 3x plus 4. A teacher circles the 4 and asks, What about the 4?">
 <defs>
@@ -99,6 +143,43 @@ footer{border-top:1px solid var(--rule)}.foot{padding:28px 0;gap:20px;font-size:
 </g>
 <path d="M514 89l18-31m-5 46 32-13m-49-15 1-17" stroke="#2452de" stroke-width="5" stroke-linecap="round" fill="none"/>
 </svg>
+</div></section>
+<section id="learning" aria-labelledby="learning-title">
+<div class="frame section">
+<div class="kicker">Error-based learning in mathematics</div>
+<h2 id="learning-title">What happens after “that’s wrong”?</h2>
+<p class="learning-intro">In error-based learning, students figure out why an answer seemed right, find the step that caused the problem and try their revised thinking on a new question. The teacher uses what students say to decide what to teach next.</p>
+<div class="case">
+<div class="reading">
+<h3>A slip or a misunderstanding?</h3>
+<p>Two students write <strong>3(x + 4) = 3x + 4</strong>. One says, “I forgot to multiply the four.” The other says, “I thought the three only went with the x.” I’d ask the first student to check a new problem. With the second, I’d draw three groups of x + 4 and count what’s in them.</p>
+<p>That’s <strong>formative assessment</strong>. I’m using the student’s explanation to decide whether to give them more practice or teach the idea a different way. One line of work alone can’t tell me which they need.</p>
+<h3>Why a surprising correction can stick</h3>
+<p>Think about a time you were positive you had the right answer. What happened when someone showed you otherwise? <a href="#memory">Janet Metcalfe’s review</a> describes a finding called the <strong>hypercorrection effect</strong>. After feedback, people often correct mistakes they were sure about more readily than mistakes they were unsure about.</p>
+<p>Before showing the solution, I’d ask students to privately predict what happens when x is zero. The original expression gives 12. The proposed answer gives 4. Now there’s a specific question worth answering.</p>
+<blockquote>“If we have three groups of four, why does this line only give us four?”</blockquote>
+</div>
+<figure aria-labelledby="chart-title">
+<div class="kicker">Research on feedback</div>
+<figcaption id="chart-title">What kind of feedback helped most?</figcaption>
+<p>Across 40 studies of computer-based learning, students saw different kinds of feedback. The largest average learning benefit came from feedback that included an explanation.</p>
+<div class="bars" aria-label="Average standardized effect size by feedback type" role="group">
+<div><div class="bar-label">Right or wrong only <span>0.05</span></div><div class="track" aria-hidden="true"><i style="width:10%"></i></div></div>
+<div><div class="bar-label">Correct answer supplied <span>0.32</span></div><div class="track" aria-hidden="true"><i style="width:64%"></i></div></div>
+<div><div class="bar-label">Explanation included <span>0.49</span></div><div class="track" aria-hidden="true"><i style="width:98%"></i></div></div>
+</div>
+<p><strong>How to read this chart</strong></p>
+<p>The bars run from 0 to 0.50 in standard deviation units. A larger number means a larger average difference in learning outcomes. A value of 0.49 does not mean grades went up 49%.</p>
+<p class="note"><a href="#feedback">Van der Kleij and colleagues (2015)</a> studied digital feedback across subjects. These averages can guide a teacher’s choice of feedback, but they can’t predict a particular Algebra 1 student’s score.</p>
+</figure>
+</div>
+<details class="demo"><summary>What does that sound like in Algebra 1?</summary>
+<p><strong>Right or wrong only</strong><br>“That answer is incorrect.”</p>
+<p><strong>Correct answer supplied</strong><br>“The answer is 3x + 12.”</p>
+<p><strong>Explanation included</strong><br>“You counted all three x’s. Each group also has a four, so we have 4 + 4 + 4. That’s where the 12 in 3x + 12 comes from.”</p>
+<p>In <a href="#algebra-research">two Algebra 1 experiments</a>, researchers found that explaining worked examples during practice helped students understand the concepts. Examples containing mistakes appeared particularly useful. I’d have students explain the correction to a partner before asking them to expand <strong>5(x + 2)</strong> on their own.</p>
+</details>
+<a class="cta" href="#examples">Explore the examples</a>
 </div></section>
 <section id="examples"><div class="frame section">
 <div class="kicker">Student thinking</div>
@@ -147,15 +228,18 @@ footer{border-top:1px solid var(--rule)}.foot{padding:28px 0;gap:20px;font-size:
 <div class="reading">
 <h3>Start with an anonymous example</h3>
 <p>I’d put one of the invented examples above on the board and label it as incorrect. Everyone gets a minute to find one thing the student did right and the first step they’d change. Using a made-up response lets the class talk about the reasoning without putting a classmate on the spot.</p>
+<h3>Give students a way to change their minds</h3>
+<p>I’d let everyone write a first answer privately. After talking with a partner, they could finish the sentence “I changed my answer because…” or “I kept my answer because…”. I’d ask for volunteers to share what changed their thinking and give credit for the explanation. That gives a student who started out unsure a way to join the discussion.</p>
 <h3>Ask students to explain the difference</h3>
 <p>Partners would compare the incorrect line with a corrected version. The <a href="#guide">What Works Clearinghouse algebra guide</a> recommends discussing worked examples. I’d ask one partner to explain the error and the other to show why the correction works.</p>
 <h3>Try the same idea with new numbers</h3>
-<p>After we discuss the example, everyone solves a fresh problem individually. I’d look for a change in the student’s explanation. A <a href="#feedback">review of computer-based feedback</a> found that explanations generally helped more than a simple right or wrong message. I’d apply that idea by naming the specific step to revisit.</p>
+<p>For an exit ticket, I’d ask students to expand <strong>4(x − 3)</strong> and explain where the −12 comes from. I’d compare their explanation with their first attempt. To check confidence separately, I’d ask, “How comfortable would you feel explaining a mistake to a partner next time?” A correct answer alone can’t tell me that.</p>
 <p><a href="#patterns">Booth and colleagues</a> found that different errors stood out at different points in Algebra 1. I’d bring the idea back when we use it in a new topic, especially when distribution shows up in equations with variables on both sides.</p>
 </div></div></section>
-<section class="frame section columns"><div><div class="kicker">My reflection</div><h2>Why I chose this topic</h2></div>
+<section id="reflection" class="frame section columns"><div><div class="kicker">My reflection</div><h2>Why I chose this topic</h2></div>
 <div class="reading"><p>I’m currently a software engineer, and one of the first things I do when my code gives me an unexpected result is try a smaller example. I want to find the exact point where what I expected and what actually happened split apart.</p>
 <p>What surprised me about the like terms example was that testing x = 1 makes the wrong shortcut look right. Changing one number makes the problem visible. That’s the kind of thing I want to bring into a high school math classroom. Before I explain a whole problem again, I’d like to ask one question that helps me understand how the student got there.</p>
+<p>I started out thinking about how to explain the right answer. After reading about feedback, I realized I’d also want to give students a chance to explain their original answer. If a student can tell me why their first idea made sense and where it stopped working, I have a much better idea of what to teach next.</p>
 <div class="signature">Anthony Bowen</div></div></section>
 </main>
 <footer><div class="frame foot"><span>Anthony Bowen &nbsp; / &nbsp; TCH ED 3310</span><a href="#sources">Sources and further reading</a></div></footer>
@@ -163,6 +247,20 @@ footer{border-top:1px solid var(--rule)}.foot{padding:28px 0;gap:20px;font-size:
 <div id="sources" hidden><main class="bibliography">
 <div class="kicker">Show Your Work</div><h1>Sources</h1>
 <p class="lead">These studies and teaching resources helped me decide which mistakes to explore and what I’d ask students next.</p>
+<article class="ref" id="memory">
+<div class="kicker">Psychology of learning</div>
+<h2>Learning from Errors</h2>
+<p>Janet Metcalfe (2017). <em>Annual Review of Psychology, 68</em>, 465–489.</p>
+<p>This review explains how corrective feedback can help people learn from mistakes, including answers they were confident about. It gave me the idea to ask for a prediction before revealing a correction.</p>
+<a href="https://pubmed.ncbi.nlm.nih.gov/27648988/" target="_blank" rel="noopener">Read the research summary</a>
+</article>
+<article class="ref" id="algebra-research">
+<div class="kicker">Learning from worked examples</div>
+<h2>Using Example Problems to Improve Student Learning in Algebra: Differentiating Between Correct and Incorrect Examples</h2>
+<p>Julie L. Booth, Karin E. Lange, Kenneth R. Koedinger and Kristie J. Newton (2013). <em>Learning and Instruction, 25</em>, 24–34.</p>
+<p>Two experiments examined guided algebra practice with worked examples. The results suggest that explaining errors can help students understand why a strategy works. This is why the examples ask students to explain a step and then try a fresh problem.</p>
+<a href="https://doi.org/10.1016/j.learninstruc.2012.11.002" target="_blank" rel="noopener">Read the journal article</a>
+</article>
 <article class="ref" id="patterns">
 <div class="kicker">Patterns in Algebra 1</div>
 <h2>Persistent and Pernicious Errors in Algebraic Problem Solving</h2>
@@ -188,8 +286,8 @@ footer{border-top:1px solid var(--rule)}.foot{padding:28px 0;gap:20px;font-size:
 <div class="kicker">Feedback</div>
 <h2>Effects of Feedback in a Computer-Based Learning Environment on Students’ Learning Outcomes: A Meta-Analysis</h2>
 <p>Fabienne M. Van der Kleij, Remco C. W. Feskens and Theo J. H. M. Eggen (2015). <em>Review of Educational Research, 85</em>(4), 475–511.</p>
-<p>Feedback that explained an answer generally had a larger effect on learning than a correctness message alone. The researchers studied digital feedback. The classroom questions on this site are my proposed way to apply that idea.</p>
-<a href="https://doi.org/10.3102/0034654314564881" target="_blank" rel="noopener">Read the journal article</a>
+<p>The feedback chart uses the three average effect sizes reported in the study’s abstract. The researchers combined 70 effect sizes from 40 studies. The classroom dialogue on this site illustrates the categories with an original math example.</p>
+<a href="https://eric.ed.gov/?id=EJ1081708" target="_blank" rel="noopener">Read the research summary</a>
 </article>
 <p class="credit">The student work on this site is fictional. I used OpenAI’s ChatGPT to help find and summarize research, draft the examples and reflection, and design and code the website.</p>
 </main>
@@ -205,10 +303,17 @@ function choose(button){
 }
 buttons.forEach(b=>b.addEventListener('click',()=>choose(b)));
 
-const links=[...document.querySelectorAll('nav a')];
+const links=Array.from(document.querySelectorAll('nav a'));
+const sourceLink=links.find(a=>a.hash==='#sources');
+const sections=links.filter(a=>a!==sourceLink);
 const pages={main:document.getElementById('homepage'),sources:document.getElementById('sources')};
 function navState(){
- const current=pages.main.hidden?links[3]:links.slice(0,3).filter(a=>document.getElementById(a.hash.slice(1)).getBoundingClientRect().top<=window.innerHeight*.34).pop()||links[0];
+ const marker=Math.max(document.querySelector('header').getBoundingClientRect().bottom+15,window.innerHeight*.34);
+ let current=sourceLink;
+ if(!pages.main.hidden){
+  current=sections.filter(a=>document.getElementById(a.hash.slice(1)).getBoundingClientRect().top<=marker).pop()||sections[0];
+  if(window.scrollY+window.innerHeight>=document.documentElement.scrollHeight-3) current=sections[sections.length-1];
+ }
  links.forEach(a=>a===current?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'));
 }
 function route(){
@@ -226,4 +331,288 @@ window.addEventListener('resize',navState);
 window.addEventListener('hashchange',route);
 route();
 </script>
+<!-- Embedded font licenses
+Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Copyright 2018 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+-->
 </body></html>
